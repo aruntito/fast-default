@@ -2,7 +2,7 @@
 
 Make websites and apps fast by default instead of optimising later. Use when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Covers Ship less; compress and size images for their display size; cache static assets hard, version file names, keep HTML fresh; render the main content first. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/fast-default
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -47,7 +45,7 @@ Use fast-default when building pages, adding images or scripts, or when load tim
 
 **Who:** Anyone doing this work with an AI agent, especially when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Ship less:** every script, font and image must earn its bytes. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Ship less:** every script, font and image must earn its bytes. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -68,22 +66,22 @@ Read it top to bottom. Each box in fast default must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are building pages, adding images or scripts, or when load time and Core Web Vitals are hurting users and ranking. A careful run:
 
-1. **Ship less:** every script, font and image must earn its bytes.
-2. Compress and size images for their display size; lazy-load below the fold.
-3. Cache static assets hard, version file names, keep HTML fresh.
-4. Render the main content first; defer everything the first screen does not need.
-5. Measure on a mid-range phone on real network, not your desk machine.
-6. Set a budget and check it in CI; regressions need a named reason.
+1. **Ship less:** every script, font and image must earn its bytes.. Evidence noted before moving on.
+2. Compress and size images for their display size; lazy-load below the fold.. Evidence noted before moving on.
+3. Cache static assets hard, version file names, keep HTML fresh.. Evidence noted before moving on.
+4. Render the main content first; defer everything the first screen does not need.. Evidence noted before moving on.
+5. Measure on a mid-range phone on real network, not your desk machine.. Evidence noted before moving on.
+6. Set a budget and check it in CI; regressions need a named reason.. Evidence noted before moving on.
 
-The output is the fast default result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the fast-default result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- A fast page on fibre can be unusable on the connection your users have.
-- Third-party scripts are other people's performance decisions in your page.
-- Teach the reflex: less shipped, measured on real devices.
+- Ignoring this rule: a fast page on fibre can be unusable on the connection your users have.
+- Ignoring this rule: third-party scripts are other people's performance decisions in your page.
+- Ignoring this rule: teach the reflex: less shipped, measured on real devices.
 
 ## Finish checklist
 
@@ -101,13 +99,13 @@ The output is the fast default result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 561 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 560 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for fast default: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -132,9 +130,9 @@ You get at the end: the fast default work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- A fast page on fibre can be unusable on the connection your users have.
-- Third-party scripts are other people's performance decisions in your page.
-- Teach the reflex: less shipped, measured on real devices.
+- Rushing past step 1 (**Ship less:** every script, font and image must earn its bytes.) because the output already looks finished.
+- Rushing past step 2 (compress and size images for their display size; lazy-load below the fold.) because the output already looks finished.
+- Rushing past step 3 (cache static assets hard, version file names, keep HTML fresh.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -152,10 +150,6 @@ Stop before the damage spreads. For fast-default, first protect what cannot be r
 
 Pair fast-default with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
